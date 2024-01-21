@@ -2,7 +2,7 @@ Just a note on the formulation needed for implementation in the code.
 
 ### Conservation of mass:
 ```math
-\int_{\Omega} \left(\frac{\partial\varrho}{\partial t}+\varrho\vec{v}\right)\eta dv = 0
+\int_{\Omega} \left(\frac{\partial\varrho}{\partial t}+div(\varrho\vec{v})\right)\eta dv = 0
 ```
 
 ### Conservation of linear momentum:
