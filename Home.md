@@ -7,8 +7,8 @@ Just a note on the formulation needed for implementation in the code.
 
 ### Conservation of linear momentum:
 ```math
-\int_{\Omega} \left[\left(\frac{\partial\varrho\vec{v}}{\partial t} + div(\varrho\vec{v}\otimes\vec{v}) - \vec{f}\right)\cdot\vec{\eta} 
-+ \pmb{\sigma}:grad(\vec{\eta}) \right]dv - \int_{\partial\Omega}\pmb{\sigma}\vec{\eta}\cdot\vec{n}ds=0 
+\int_{\Omega} \left[\left(\frac{\partial\varrho\vec{v}}{\partial t} + \vec{v}div(\varrho\vec{v}) + \varrho\vec{v}\cdot grad(\vec{v})
+- \vec{f}\right)\cdot\vec{\eta} + \pmb{\sigma}:grad(\vec{\eta}) \right]dv - \int_{\partial\Omega}\pmb{\sigma}\vec{\eta}\cdot\vec{n}ds=0 
 ```
 
 ### Conservation of energy:
